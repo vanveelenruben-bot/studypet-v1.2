@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Study Pet</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOGIN -->
+  <div id="login-screen">
+    <div class="logo">🐱</div>
+    <h1>Study Pet</h1>
+    <p>Study to earn coins, feed your pixel pet, and level up.</p>
+    <input class="field" id="login-email" type="email" placeholder="Email" autocomplete="email" />
+    <input class="field" id="login-password" type="password" placeholder="Password" autocomplete="current-password" />
+    <div class="login-error" id="login-error"></div>
+    <button class="btn-primary" id="login-btn">Log In</button>
+    <button class="btn-secondary" id="create-account-btn">Create Account</button>
+  </div>
+
+  <!-- APP -->
+  <div id="app" class="hidden">
+    <div id="screen" class="screen"></div>
+    <div id="tabbar"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
